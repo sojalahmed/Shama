@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>27 November • শুভ জন্মদিন সামা</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cormorant Garamond, Hind Siliguri & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hind+Siliguri:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF6F0',
+            sand: '#F0E8DC',
+            cardPaper: '#FFFDF9',
+            terracotta: '#C85A32',
+            sage: '#5F6F52',
+            espresso: '#2A231E',
+            inkMuted: '#63584F',
+            goldMuted: '#C59B5F',
+            borderWarm: '#E3D8C8'
+          },
+          fontFamily: {
+            serifEn: ['"Cormorant Garamond"', 'serif'],
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            monoSubtle: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF6F0;
+      color: #2A231E;
+      overflow-x: hidden;
+      min-height: 100dvh;
+      scroll-behavior: smooth;
+    }
+
+    /* Subtle Tactile Paper Texture */
+    .paper-texture {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)'/%3E%3C/svg%3E");
+    }
+
+    /* Subtle Film-Edge Perforation Detail (Pure CSS, No Image) */
+    .film-edge-line {
+      background-image: repeating-linear-gradient(
+        to right,
+        #D6C9B6 0px,
+        #D6C9B6 8px,
+        transparent 8px,
+        transparent 16px
+      );
+      height: 3px;
+      width: 100%;
+    }
+
+    /* Tactile Wax Seal Button */
+    .wax-seal-btn {
+      background: radial-gradient(circle at 32% 28%, #D96E47, #C85A32 60%, #A34523 100%);
+      box-shadow: 0 10px 24px -4px rgba(163, 69, 35, 0.35), inset 0 1.5px 3px rgba(255, 255, 255, 0.3);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+    .wax-seal-btn:active {
+      transform: scale(0.94);
+    }
+
+    /* Smooth Layer Reveal Animation */
+    .fade-up-enter {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .fade-up-enter.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Minimalist Candle Flame Flicker */
+    @keyframes gentleFlicker {
+      0%, 100% { transform: scale(1) rotate(-1.5deg); opacity: 0.96; }
+      40% { transform: scale(1.05, 0.96) rotate(1.5deg); opacity: 1; }
+      75% { transform: scale(0.96, 1.04) rotate(-1deg); opacity: 0.92; }
+    }
+    .flame-anim {
+      transform-origin: bottom center;
+      animation: gentleFlicker 1.5s infinite ease-in-out;
+    }
+
+    /* Smoke Drift Animation when blown out */
+    @keyframes smokeRise {
+      0% { opacity: 0.75; transform: translateY(0) scale(0.9); }
+      100% { opacity: 0; transform: translateY(-24px) scale(1.25); }
+    }
+    .smoke-active {
+      animation: smokeRise 1.8s ease-out forwards;
+    }
+
+    /* Confetti Particle Canvas */
+    #celebration-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 45;
+    }
+  </style>
+</head>
+<body class="font-bengali antialiased selection:bg-terracotta/15 selection:text-espresso">
+
+  <!-- Subtle Paper Grain Overlay -->
+  <div class="paper-texture"></div>
+
+  <!-- Confetti Canvas for Surprise Reveal -->
+  <canvas id="celebration-canvas"></canvas>
+
+  <!-- Mobile-First Centered Container (Max 480px) -->
+  <div class="w-full max-w-[480px] mx-auto px-5 py-6 min-h-[100dvh] flex flex-col justify-center">
+
+    <!-- =================================================================== -->
+    <!-- LAYER 1: MINIMALIST VINTAGE TICKET / ENVELOPE COVER                 -->
+    <!-- =================================================================== -->
+    <section id="layer-1-cover" class="w-full transition-all duration-500">
+      <div class="relative rounded-[28px] bg-cardPaper border border-borderWarm shadow-[0_14px_38px_-14px_rgba(42,35,30,0.12)] overflow-hidden p-7 sm:p-9 text-center">
+
+        <!-- Top Film-Edge Detail -->
+        <div class="film-edge-line opacity-60 mb-7"></div>
+
+        <!-- Subtle Aesthetic Stamp -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sand/70 border border-borderWarm text-[11px] font-monoSubtle tracking-widest text-inkMuted mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+          <span>27.11 // EST. BOND</span>
+        </div>
+
+        <!-- Date & Recipient Title -->
+        <p class="font-serifEn italic text-lg text-goldMuted mb-1">
+          Twenty-Seventh of November
+        </p>
+        <h1 class="font-serifEn text-4xl sm:text-[42px] font-semibold tracking-tight text-espresso leading-tight mb-3">
+        shama
+        </h1>
+        <p class="text-sm text-inkMuted leading-relaxed max-w-[280px] mx-auto mb-8">
+          দিনের একদম শেষ প্রহরে, তোমার জন্য ছোট্ট একটি বার্তা।
+        </p>
+
+        <!-- Divider with Ticket Notches -->
+        <div class="relative flex items-center justify-center my-6">
+          <div class="w-full border-t border-dashed border-borderWarm"></div>
+          <span class="px-3 bg-cardPaper font-monoSubtle text-[10px] uppercase tracking-[0.2em] text-sage shrink-0">
+            You are the best sister from another mother <br>in all over the world.
+          </span>
+        </div>
+
+        <!-- Interactive Wax Seal / Open Button -->
+        <div class="pt-3 pb-2 flex flex-col items-center">
+          <button id="open-card-btn" type="button"
+            class="wax-seal-btn w-24 h-24 rounded-full flex flex-col items-center justify-center text-cardPaper cursor-pointer focus:outline-none">
+            <span class="font-serifEn text-2xl font-semibold tracking-wide"></span>
+            <span class="text-[11px] font-medium tracking-wide opacity-95 mt-0.5">খুলে দেখো</span>
+          </button>
+          <span class="font-monoSubtle text-[10px] uppercase tracking-widest text-inkMuted/70 mt-4">
+            TAP TO OPEN CARD
+          </span>
+        </div>
+
+        <!-- Bottom Film-Edge Detail -->
+        <div class="film-edge-line opacity-60 mt-7"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- LAYERS 2 & 3: HEARTFELT NOTE & SURPRISE GIFT REVEAL                 -->
+    <!-- =================================================================== -->
+    <main id="layers-content" class="hidden w-full space-y-6 pb-10">
+
+      <!-- Top Mini Header -->
+      <header class="fade-up-enter flex items-center justify-between px-1 pt-1">
+        <span class="font-monoSubtle text-[11px] tracking-widest text-inkMuted">
+          27.11 // SAMA
+        </span>
+        <span class="font-serifEn italic text-sm text-terracotta">
+          Sister from another mother
+        </span>
+      </header>
+
+      <!-- ================================================================= -->
+      <!-- LAYER 2: REALISTIC, NATURAL BENGALI BIRTHDAY NOTE                 -->
+      <!-- ================================================================= -->
+      <article class="fade-up-enter rounded-[26px] bg-cardPaper border border-borderWarm shadow-[0_10px_30px_-12px_rgba(42,35,30,0.08)] p-6 sm:p-8">
+
+        <!-- Header Stamp -->
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-sand">
+          <div>
+            <p class="font-monoSubtle text-[10px] uppercase tracking-[0.18em] text-sage">
+              27 NOVEMBER • LATE NIGHT NOTE
+            </p>
+            <h2 class="font-serifEn text-3xl font-semibold text-espresso mt-0.5">
+              Happy Birthday, <span class="italic text-terracotta">Shama</span>
+            </h2>
+          </div>
+          <div class="text-right font-monoSubtle text-[11px] text-goldMuted border border-goldMuted/40 rounded-lg px-2.5 py-1 bg-paper">
+            27.11
+          </div>
+        </div>
+
+        <!-- Realistic, Grounded Bengali Text -->
+        <div class="space-y-4 text-[15.5px] leading-[1.85] text-espresso/95 font-normal">
+          <p class="font-medium text-terracotta">
+            শুভ জন্মদিন, সামা।
+          </p>
+
+          <p>
+            আমি জানি উইশ করতে একটু দেরিই করে ফেলেছি। রাত ১২টার পরপরই উইশ করা উচিত ছিল, অথচ ২৭শে নভেম্বর প্রায় শেষ হয়ে পরের দিন চলে আসার ঠিক আগমুহূর্তে তোমাকে লিখছি। কারণ একটাই শেষের সময়টাই শ্রেষ্ঠ হয়ে থাকে সবকিছুতে।
+          </p>
+
+          <p>
+            তুমি জানোই, আমি তোমাকে সবসময় নিজের ছোট বোনের মতোই দেখি—একজন <span class="font-medium text-espresso">sister from another mother</span>। আমার কাছে তুমি ভীষণ আন্ডারস্ট্যান্ডিং একটা মেয়ে। মানুষ হিসেবে খুবই ভালো একজন মানুষ । আমি চাই আমাদের এই সম্পর্কটা এভাবেই টিকে থাকুক।  
+          </p>
+
+          <p>
+            তুমি যেভাবে ছোট ছোট মুহূর্তগুলো উপভোগ করো এবং নিজের মতো করে গুছিয়ে রাখো, সামনের দিনগুলোও যেন ঠিক ততটাই শান্ত, সুন্দর আর আনন্দের হয়। সবকিছু যেন তোমার সাথে ভালো হই এবং যা কল্পনা করে রেখেছো সবকিছু যেন বাস্তবায়ন করতে পারো । 
+          </p>
+
+          <div class="pt-3 mt-4 border-t border-sand flex items-center justify-between">
+            <div>
+              <p class="text-xs text-inkMuted">অনেক শুভকামনাসহ,</p>
+              <p class="font-medium text-base text-espresso mt-0.5">Your Bro </p>
+            </div>
+            <span class="font-monoSubtle text-[10px] tracking-widest text-sage bg-sage/10 px-2.5 py-1 rounded-full">
+              ALWAYS RESPECTED
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================================================================= -->
+      <!-- LAYER 3: INTERACTIVE SURPRISE GIFT REVEAL                         -->
+      <!-- ================================================================= -->
+      <section class="fade-up-enter rounded-[26px] bg-sand/65 border border-borderWarm p-6 sm:p-7 text-center relative overflow-hidden">
+
+        <!-- Closed Surprise State -->
+        <div id="gift-closed" class="py-3">
+          <p class="font-monoSubtle text-[10px] uppercase tracking-[0.2em] text-sage mb-2">
+            ONE MORE THING
+          </p>
+          <h3 class="text-xl font-semibold text-espresso mb-2">
+            তোমার জন্য ছোট্ট একটা সারপ্রাইজ
+          </h3>
+          <p class="text-sm text-inkMuted mb-6 max-w-[270px] mx-auto leading-relaxed">
+            জন্মদিন যেহেতু, তাই শুধু কথায় শেষ করলে তো হয় না। নিচের কার্ডটি ট্যাপ করে খুলে দেখো।
+          </p>
+
+          <button id="reveal-gift-btn" type="button"
+            class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-espresso text-cardPaper text-sm font-medium tracking-wide shadow-sm hover:bg-terracotta active:scale-95 transition-all cursor-pointer">
+            <span>সারপ্রাইজটি খোলো</span>
+            <span class="text-goldMuted">✦</span>
+          </button>
+        </div>
+
+        <!-- Opened Surprise State -->
+        <div id="gift-opened" class="hidden opacity-0 transition-opacity duration-700 space-y-5 text-left">
+
+          <!-- 1. Meaningful Lifetime Brotherly Support Keepsake Card -->
+          <div class="rounded-2xl bg-cardPaper border border-goldMuted/50 p-5 shadow-2xs relative overflow-hidden">
+            <div class="flex items-center justify-between text-[10px] font-monoSubtle uppercase tracking-widest text-goldMuted mb-2">
+              <span>PROMISE CARD </span>
+              <span>ALWAYS VALID</span>
+            </div>
+            <h4 class="font-serifEn text-2xl font-semibold text-espresso mb-1.5">
+              Always <span class="italic text-terracotta">Here For You</span>
+            </h4>
+            <p class="text-[11px] font-medium text-sage mb-2.5">
+              
+            </p>
+            <p class="text-sm text-espresso/90 leading-[1.8] mb-4">
+             যদিও এটা আমি সবসময় বলি তারপরেও আজকের দিনে তোমাকে আবার মনে করিয়ে দিচ্ছি, জীবনের যেকোনো পর্যায়ে যেকোনো সময় যখনই তোমার হেল্প তোমার দরকার হবে অবশ্যই বলবে। আমি যতটুকু আমার দ্বারা সম্ভব সবসময় তোমাকে সাহায্য করব এবং সবসময় তোমার পাশে থাকবো ।as a big brother   যেকোনো পরিস্থিতিতে যেমনই হোক আমাকে তুমি জানাবে। আমি তোমাকে নিজের সাধ্য অনুযায়ী সবটুকু হেল্প করার চেষ্টা করব। এটা আমার অঙ্গীকার।
+            </p>
+            <div class="pt-3 border-t border-dashed border-borderWarm flex items-center justify-between">
+              <span class="text-[11px] font-monoSubtle text-inkMuted">
+                FOR: SHAMA
+              </span>
+              <button id="keep-note-btn" type="button"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sage/15 text-sage border border-sage/30 text-[11px] font-medium hover:bg-sage hover:text-cardPaper active:scale-95 transition-all cursor-pointer">
+                <span id="keep-note-icon">✦</span>
+                <span id="keep-note-text">কথাটা মনে রাখলাম</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Interactive Minimalist Birthday Candle -->
+          <div class="rounded-2xl bg-cardPaper border border-borderWarm p-5 text-center">
+            <p class="font-monoSubtle text-[10px] uppercase tracking-[0.18em] text-inkMuted mb-1">
+              MIDNIGHT WISH
+            </p>
+            <p id="candle-prompt" class="text-sm font-medium text-espresso mb-4">
+              একটা উইশ করে মোমবাতিটা নিভিয়ে দাও
+            </p>
+
+            <!-- Pure Minimalist Vector Candle -->
+            <button id="candle-btn" type="button" aria-label="Blow out birthday candle"
+              class="inline-flex flex-col items-center justify-center py-2 px-6 rounded-2xl hover:bg-paper transition cursor-pointer focus:outline-none">
+              <svg width="64" height="108" viewBox="0 0 64 108" class="overflow-visible">
+                <!-- Soft Warm Halo -->
+                <circle id="flame-halo" cx="32" cy="24" r="20" fill="rgba(197, 155, 95, 0.22)" class="transition-opacity duration-500" />
+                <!-- Flame -->
+                <g id="candle-flame" class="flame-anim">
+                  <path d="M32 7 C39 17, 39 27, 32 32 C25 27, 25 17, 32 7 Z" fill="#C85A32" />
+                  <path d="M32 14 C35.5 20, 35.5 26, 32 29 C28.5 26, 28.5 20, 32 14 Z" fill="#FFF7DF" />
+                </g>
+                <!-- Subtle Smoke Line (Visible after blow out) -->
+                <path id="candle-smoke" d="M32 30 Q27 21 33 13 T31 1" fill="none" stroke="#8C8074" stroke-width="1.8" stroke-linecap="round" class="opacity-0" />
+                <!-- Wick -->
+                <line x1="32" y1="31" x2="32" y2="39" stroke="#2A231E" stroke-width="2" stroke-linecap="round" />
+                <!-- Candle Wax Cylinder -->
+                <rect x="22" y="39" width="20" height="54" rx="5" fill="#F0E8DC" stroke="#D6C9B6" stroke-width="1.5" />
+                <!-- Minimalist Terracotta & Sage Stripes -->
+                <line x1="22" y1="54" x2="42" y2="59" stroke="#5F6F52" stroke-width="3" />
+                <line x1="22" y1="72" x2="42" y2="77" stroke="#C85A32" stroke-width="3" />
+                <!-- Base -->
+                <ellipse cx="32" cy="95" rx="22" ry="4.5" fill="#C59B5F" />
+              </svg>
+              <span id="candle-hint" class="mt-2 font-monoSubtle text-[10px] uppercase tracking-widest text-terracotta">
+                TAP CANDLE
+              </span>
+            </button>
+
+            <!-- Wish Confirmed Note -->
+            <div id="wish-done-box" class="hidden mt-3 pt-3 border-t border-sand">
+              <p class="text-sm text-sage font-medium">
+                তোমার সব সুন্দর ইচ্ছেগুলো পূরণ হোক, সামা। শুভ জন্মদিন!
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Minimal Footer -->
+      <footer class="fade-up-enter text-center pt-2 pb-4">
+        <p class="font-monoSubtle text-[10px] tracking-[0.2em] text-inkMuted/75 uppercase">
+          27 NOVEMBER • SISTER FROM ANOTHER MOTHER
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. LAYER 1 -> LAYER 2 TRANSITION (OPENING THE WAX SEAL COVER)
+    // =========================================================================
+    const layer1Cover = document.getElementById('layer-1-cover');
+    const openCardBtn = document.getElementById('open-card-btn');
+    const layersContent = document.getElementById('layers-content');
+
+    openCardBtn.addEventListener('click', () => {
+      playSoftTapTone(523.25); // Gentle C5 chime
+      layer1Cover.style.opacity = '0';
+      layer1Cover.style.transform = 'translateY(-14px) scale(0.98)';
+
+      setTimeout(() => {
+        layer1Cover.classList.add('hidden');
+        layersContent.classList.remove('hidden');
+
+        // Staggered smooth reveal for inner sections
+        const fadeEls = layersContent.querySelectorAll('.fade-up-enter');
+        fadeEls.forEach((el, idx) => {
+          setTimeout(() => {
+            el.classList.add('is-visible');
+          }, idx * 140);
+        });
+      }, 420);
+    });
+
+    // =========================================================================
+    // 2. LAYER 3 SURPRISE REVEAL
+    // =========================================================================
+    const revealGiftBtn = document.getElementById('reveal-gift-btn');
+    const giftClosed = document.getElementById('gift-closed');
+    const giftOpened = document.getElementById('gift-opened');
+
+    revealGiftBtn.addEventListener('click', () => {
+      playWarmChord();
+      launchWarmConfetti(60);
+
+      giftClosed.classList.add('hidden');
+      giftOpened.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        giftOpened.classList.remove('opacity-0');
+      });
+    });
+
+    // =========================================================================
+    // 2.5 INTERACTIVE KEEPSAKE NOTE STAMP
+    // =========================================================================
+    const keepNoteBtn = document.getElementById('keep-note-btn');
+    const keepNoteIcon = document.getElementById('keep-note-icon');
+    const keepNoteText = document.getElementById('keep-note-text');
+    let isNoteKept = false;
+
+    keepNoteBtn.addEventListener('click', () => {
+      if (isNoteKept) return;
+      isNoteKept = true;
+      playSoftTapTone(587.33); // Gentle D5 chime
+      keepNoteIcon.textContent = '✓';
+      keepNoteText.textContent = 'মনে রাখা হলো';
+      keepNoteBtn.classList.remove('bg-sage/15', 'text-sage');
+      keepNoteBtn.classList.add('bg-sage', 'text-cardPaper');
+    });
+
+    // =========================================================================
+    // 3. INTERACTIVE CANDLE BLOW OUT
+    // =========================================================================
+    const candleBtn = document.getElementById('candle-btn');
+    const candleFlame = document.getElementById('candle-flame');
+    const flameHalo = document.getElementById('flame-halo');
+    const candleSmoke = document.getElementById('candle-smoke');
+    const candleHint = document.getElementById('candle-hint');
+    const candlePrompt = document.getElementById('candle-prompt');
+    const wishDoneBox = document.getElementById('wish-done-box');
+
+    let isCandleOut = false;
+
+    candleBtn.addEventListener('click', () => {
+      if (isCandleOut) return;
+      isCandleOut = true;
+
+      playSoftTapTone(659.25); // Gentle E5 chime
+      candleFlame.classList.add('hidden');
+      flameHalo.classList.add('opacity-0');
+      candleSmoke.classList.remove('opacity-0');
+      candleSmoke.classList.add('smoke-active');
+
+      candlePrompt.textContent = 'উইশ করা সম্পন্ন হয়েছে ✨';
+      candleHint.textContent = 'WISH MADE';
+      candleHint.classList.replace('text-terracotta', 'text-sage');
+      wishDoneBox.classList.remove('hidden');
+
+      launchWarmConfetti(35);
+    });
+
+    // =========================================================================
+    // 4. SUBTLE TERRACOTTA, SAGE & GOLD CONFETTI PARTICLES
+    // =========================================================================
+    const canvas = document.getElementById('celebration-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function launchWarmConfetti(count = 55) {
+      const palette = ['#C85A32', '#C59B5F', '#5F6F52', '#DFB67C'];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: canvas.width * 0.5 + (Math.random() - 0.5) * 140,
+          y: canvas.height * 0.55,
+          vx: (Math.random() - 0.5) * 7,
+          vy: -Math.random() * 7 - 2.5,
+          size: Math.random() * 5 + 3,
+          color: palette[Math.floor(Math.random() * palette.length)],
+          alpha: 1,
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.15
+        });
+      }
+      if (!animId) animateParticles();
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.18; // soft gravity
+        p.vx *= 0.99;
+        p.alpha -= 0.013;
+        p.rotation += p.vRot;
+
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.alpha);
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rotation);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+        ctx.restore();
+      });
+
+      particles = particles.filter((p) => p.alpha > 0);
+      if (particles.length > 0) {
+        animId = requestAnimationFrame(animateParticles);
+      } else {
+        animId = null;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    // =========================================================================
+    // 5. GENTLE WEB AUDIO TONES (NO EXTERNAL AUDIO FILES)
+    // =========================================================================
+    let audioCtx = null;
+
+    function getAudioContext() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playSoftTapTone(freq) {
+      try {
+        const ac = getAudioContext();
+        if (!ac) return;
+        const osc = ac.createOscillator();
+        const gain = ac.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, ac.currentTime);
+        gain.gain.setValueAtTime(0.001, ac.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.08, ac.currentTime + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.45);
+        osc.connect(gain);
+        gain.connect(ac.destination);
+        osc.start();
+        osc.stop(ac.currentTime + 0.48);
+      } catch (e) {}
+    }
+
+    function playWarmChord() {
+      [523.25, 659.25, 783.99].forEach((freq, i) => {
+        setTimeout(() => playSoftTapTone(freq), i * 75);
+      });
+    }
+  </script>
+</body>
+</html>
